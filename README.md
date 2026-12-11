@@ -17,7 +17,7 @@ Application développée avec Flutter et Dart, intégrant un formulaire de conne
 Application développée avec Flutter et Dart permettant de découvrir les films du Studio Ghibli à travers une galerie interactive affichant dynamiquement les titres, les affiches et les descriptions des films.
 
 [Accéder au projet](https://github.com/amineAlgh/Movies_App_Flutter)
-### 4. Flutter Movies Login App
+# 4. Flutter Movies Login App
 
 Application résultant de la fusion des TP1 et TP2 Flutter, combinant un formulaire de connexion avec validation des champs, un menu latéral dynamique et une galerie interactive des films du Studio Ghibli utilisant une API REST.
 
