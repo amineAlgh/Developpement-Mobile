@@ -7,12 +7,12 @@ Application Android développée en Java et XML avec Android Studio, intégrant 
 
 [Accéder au projet](https://github.com/amineAlgh/Calculatrice_Projet_Java)
 
-### 2. Flutter Login App
+# 2. Flutter Login App
 
 Application développée avec Flutter et Dart, intégrant un formulaire de connexion avec validation des champs, affichage et masquage du mot de passe, ainsi qu'un menu latéral dynamique permettant d'afficher les informations de l'utilisateur et de se déconnecter.
 
 [Accéder au projet](https://github.com/amineAlgh/Flutter-Login-App)
-### 3. Flutter Movies App
+# 3. Flutter Movies App
 
 Application développée avec Flutter et Dart permettant de découvrir les films du Studio Ghibli à travers une galerie interactive affichant dynamiquement les titres, les affiches et les descriptions des films.
 
